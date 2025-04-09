@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #ff76d8;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.header_text {
+    font-size: 3em;
+    color: #ffffff;
+}
+
+.gif_container img {
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+}
+
+@media screen and (max-width: 600px) {
+    .header_text {
+        font-size: 2em;
+    }
+}
