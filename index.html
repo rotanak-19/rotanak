@@ -1,3 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vendor movements</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="header__left">
+          <h1 class="title">Vendor movements</h1>
+          <span class="pill">240 vendors</span>
+        </div>
+        <div class="header__right">
+          <button class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3v12m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Import</span>
+          </button>
+          <button class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Add vendor</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="toolbar">
+        <div class="tabs" role="tablist" aria-label="View options">
+          <button class="tab is-active" role="tab" aria-selected="true">View all</button>
+          <button class="tab" role="tab" aria-selected="false">Monitored</button>
+          <button class="tab" role="tab" aria-selected="false">Text</button>
+        </div>
+        <div class="search-and-filters">
+          <div class="search">
+            <svg class="search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 21l-4.35-4.35m1.35-5.65a7 7 0 11-14 0 7 7 0 0114 0z" stroke="#667085" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <input class="search__input" placeholder="Search" />
+          </div>
+          <button class="btn btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 6h18M7 12h10M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Filters</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="card">
+        <table class="vendors-table" role="table">
+          <thead>
+            <tr>
+              <th scope="col">Vendor</th>
+              <th scope="col">Rating</th>
+              <th scope="col">Last assessed</th>
+              <th scope="col">License use</th>
+              <th scope="col" class="visually-hidden">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <div class="vendor">
+                  <div class="avatar avatar--blue"></div>
+                  <div class="vendor__meta">
+                    <div class="vendor__name">Catalog</div>
+                    <div class="vendor__url">catalogapp.io</div>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <div class="rating">
+                  <div class="rating__bar" aria-hidden="true">
+                    <div class="rating__fill" style="width: 70%"></div>
+                  </div>
+                  <div class="rating__score">60</div>
+                  <span class="trend trend--up">5%</span>
+                </div>
+              </td>
+              <td>22 Jan 2022</td>
+              <td>
+                <span class="tag tag--status tag--active"><span class="dot"></span> Active</span>
+                <span class="tag tag--blue">Customer data</span>
+                <span class="tag tag--indigo">Admin</span>
+                <span class="tag tag--gray">+4</span>
+              </td>
+              <td class="actions">
+                <button class="icon-btn" aria-label="Delete">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 6h18M8 6V4h8v2m-1 0l-1 14H9L8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button class="icon-btn" aria-label="Edit">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 20h9M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4 12.5-12.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="vendor">
+                  <div class="avatar avatar--teal"></div>
+                  <div class="vendor__meta">
+                    <div class="vendor__name">CircooIes</div>
+                    <div class="vendor__url">getcirooles.com</div>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <div class="rating">
+                  <div class="rating__bar" aria-hidden="true">
+                    <div class="rating__fill" style="width: 80%"></div>
+                  </div>
+                  <div class="rating__score">72</div>
+                  <span class="trend trend--down">4%</span>
+                </div>
+              </td>
+              <td>20 Jan 2022</td>
+              <td>
+                <span class="tag tag--status tag--active"><span class="dot"></span> Active</span>
+                <span class="tag tag--purple">Business data</span>
+                <span class="tag tag--indigo">Admin</span>
+                <span class="tag tag--gray">+2</span>
+              </td>
+              <td class="actions">
+                <button class="icon-btn" aria-label="Delete">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 6h18M8 6V4h8v2m-1 0l-1 14H9L8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button class="icon-btn" aria-label="Edit">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 20h9M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4 12.5-12.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="vendor">
+                  <div class="avatar avatar--orange"></div>
+                  <div class="vendor__meta">
+                    <div class="vendor__name">Command+R</div>
+                    <div class="vendor__url">cmdr.ai</div>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <div class="rating">
+                  <div class="rating__bar" aria-hidden="true">
+                    <div class="rating__fill" style="width: 65%"></div>
+                  </div>
+                  <div class="rating__score">78</div>
+                  <span class="trend trend--up">6%</span>
+                </div>
+              </td>
+              <td>24 Jan 2022</td>
+              <td>
+                <span class="tag tag--status tag--active"><span class="dot"></span> Active</span>
+                <span class="tag tag--blue">Customer data</span>
+                <span class="tag tag--pink">Financials</span>
+              </td>
+              <td class="actions">
+                <button class="icon-btn" aria-label="Delete">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 6h18M8 6V4h8v2m-1 0l-1 14H9L8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button class="icon-btn" aria-label="Edit">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 20h9M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4 12.5-12.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="vendor">
+                  <div class="avatar avatar--blue-2"></div>
+                  <div class="vendor__meta">
+                    <div class="vendor__name">Hourglass</div>
+                    <div class="vendor__url">hourglass.app</div>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <div class="rating">
+                  <div class="rating__bar" aria-hidden="true">
+                    <div class="rating__fill" style="width: 45%"></div>
+                  </div>
+                  <div class="rating__score">38</div>
+                  <span class="trend trend--up">8%</span>
+                </div>
+              </td>
+              <td>26 Jan 2022</td>
+              <td>
+                <span class="tag tag--status tag--active"><span class="dot"></span> Active</span>
+                <span class="tag tag--gray-2">Database access</span>
+                <span class="tag tag--indigo">Admin</span>
+              </td>
+              <td class="actions">
+                <button class="icon-btn" aria-label="Delete">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 6h18M8 6V4h8v2m-1 0l-1 14H9L8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button class="icon-btn" aria-label="Edit">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 20h9M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4 12.5-12.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="vendor">
+                  <div class="avatar avatar--lavender"></div>
+                  <div class="vendor__meta">
+                    <div class="vendor__name">Layers</div>
+                    <div class="vendor__url">getlayers.io</div>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <div class="rating">
+                  <div class="rating__bar" aria-hidden="true">
+                    <div class="rating__fill" style="width: 50%"></div>
+                  </div>
+                  <div class="rating__score">42</div>
+                  <span class="trend trend--down">1%</span>
+                </div>
+              </td>
+              <td>18 Jan 2022</td>
+              <td>
+                <span class="tag tag--status tag--active"><span class="dot"></span> Active</span>
+                <span class="tag tag--orange-2">Salesforce</span>
+                <span class="tag tag--indigo">Admin</span>
+                <span class="tag tag--gray">+2</span>
+              </td>
+              <td class="actions">
+                <button class="icon-btn" aria-label="Delete">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 6h18M8 6V4h8v2m-1 0l-1 14H9L8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button class="icon-btn" aria-label="Edit">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 20h9M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4 12.5-12.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="vendor">
+                  <div class="avatar avatar--purple"></div>
+                  <div class="vendor__meta">
+                    <div class="vendor__name">Quotient</div>
+                    <div class="vendor__url">quotient.co</div>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <div class="rating">
+                  <div class="rating__bar" aria-hidden="true">
+                    <div class="rating__fill" style="width: 75%"></div>
+                  </div>
+                  <div class="rating__score">66</div>
+                  <span class="trend trend--down">6%</span>
+                </div>
+              </td>
+              <td>28 Jan 2022</td>
+              <td>
+                <span class="tag tag--status tag--active"><span class="dot"></span> Active</span>
+                <span class="tag tag--purple">Business data</span>
+                <span class="tag tag--indigo">Admin</span>
+                <span class="tag tag--gray">+4</span>
+              </td>
+              <td class="actions">
+                <button class="icon-btn" aria-label="Delete">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 6h18M8 6V4h8v2m-1 0l-1 14H9L8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button class="icon-btn" aria-label="Edit">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 20h9M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4 12.5-12.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="vendor">
+                  <div class="avatar avatar--mint"></div>
+                  <div class="vendor__meta">
+                    <div class="vendor__name">Sisyphus</div>
+                    <div class="vendor__url">sisyphus.com</div>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <div class="rating">
+                  <div class="rating__bar" aria-hidden="true">
+                    <div class="rating__fill" style="width: 90%"></div>
+                  </div>
+                  <div class="rating__score">91</div>
+                  <span class="trend trend--up">2%</span>
+                </div>
+              </td>
+              <td>16 Jan 2022</td>
+              <td>
+                <span class="tag tag--status tag--inactive"><span class="dot"></span> Inactive</span>
+                <span class="tag tag--blue">Customer data</span>
+                <span class="tag tag--pink">Financials</span>
+              </td>
+              <td class="actions">
+                <button class="icon-btn" aria-label="Delete">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 6h18M8 6V4h8v2m-1 0l-1 14H9L8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button class="icon-btn" aria-label="Edit">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 20h9M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4 12.5-12.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="pagination">
+          <div class="pagination__info">Page 1 of 10</div>
+          <div class="pagination__actions">
+            <button class="btn btn-outline">Previous</button>
+            <button class="btn btn-outline">Next</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="credits" aria-hidden="true">
+      Static HTML/CSS demo
+    </footer>
+  </body>
+  </html>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
